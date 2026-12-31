@@ -1,8 +1,18 @@
-# House Call — Curling
+# house-call-curling
 
-An original top-down curling game in a single static page. No build step,
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/a2833258646-rgb/house-call-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/a2833258646-rgb/house-call-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+House Call — an original top-down curling game in a single static page. No build step,
 no assets, no network requests: open `game/index.html` in a desktop browser
 (or serve the folder) and play offline.
+
+## Run it
+
+```sh
+node main.ts
+```
 
 ![Aiming a draw](screenshots/01-aim.jpg)
 ![Sweeping a stone home](screenshots/02-sweep.jpg)
@@ -53,3 +63,7 @@ two players on one keyboard. Match length is configurable (2/4/6 ends,
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125) · AI agents build software for cash rewards</sub>
